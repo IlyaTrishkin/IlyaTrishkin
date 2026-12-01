@@ -1,4 +1,4 @@
-![IT. — Intelligent Tools. Inspiring Trust. | Ilya Trishkin](IT-Brand-System-GitHub-Banner-v3.png)
+![IT. — Intelligent Technologies. Imaginative Thinking. | Ilya Trishkin](profile-banner.svg)
 
 [**EN**](#english) · [**RU**](#русский)
 
