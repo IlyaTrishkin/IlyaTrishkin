@@ -26,11 +26,32 @@ I value a systematic approach: security requirements should be understandable, m
 
 ### Development Directions
 
-| **01 · CYBERSECURITY** | **02 · LINUX & INFRASTRUCTURE** |
-|---|---|
-| Security tools, assessment, monitoring, and automation | Linux systems, infrastructure, and administration |
-| **03 · AI & EDUCATION** | **04 · SOFTWARE ENGINEERING** |
-| Intelligent tools and educational software | Application development and engineering practices |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/01-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="01" />
+      <strong>CYBERSECURITY</strong><br/>
+      Security tools, assessment, monitoring, and automation
+    </td>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/02-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="02" />
+      <strong>LINUX &amp; INFRASTRUCTURE</strong><br/>
+      Linux systems, infrastructure, and administration
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/03-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="03" />
+      <strong>AI &amp; EDUCATION</strong><br/>
+      Intelligent tools and educational software
+    </td>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/04-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="04" />
+      <strong>SOFTWARE ENGINEERING</strong><br/>
+      Application development and engineering practices
+    </td>
+  </tr>
+</table>
 
 ### Engineering Principles
 
@@ -64,11 +85,32 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ### Направления разработки
 
-| **01 · КИБЕРБЕЗОПАСНОСТЬ** | **02 · LINUX И ИНФРАСТРУКТУРА** |
-|---|---|
-| Инструменты ИБ, аудит, мониторинг и автоматизация | Linux-системы, инфраструктура и администрирование |
-| **03 · ИИ И ОБРАЗОВАНИЕ** | **04 · РАЗРАБОТКА ПО** |
-| Интеллектуальные инструменты и образовательное ПО | Приложения и инженерные практики |
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/01-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="01" />
+      <strong>КИБЕРБЕЗОПАСНОСТЬ</strong><br/>
+      Инструменты ИБ, аудит, мониторинг и автоматизация
+    </td>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/02-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="02" />
+      <strong>LINUX И ИНФРАСТРУКТУРА</strong><br/>
+      Linux-системы, инфраструктура и администрирование
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/03-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="03" />
+      <strong>ИИ И ОБРАЗОВАНИЕ</strong><br/>
+      Интеллектуальные инструменты и образовательное ПО
+    </td>
+    <td width="50%">
+      <img src="https://img.shields.io/badge/04-B6F23A?style=flat-square&labelColor=B6F23A&color=B6F23A" alt="04" />
+      <strong>РАЗРАБОТКА ПО</strong><br/>
+      Приложения и инженерные практики
+    </td>
+  </tr>
+</table>
 
 ### Инженерные принципы
 
