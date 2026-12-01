@@ -6,15 +6,9 @@
 
 ## English
 
-### About
-
 ![About Ilya Trishkin — Information Security Professional](IT-About-Me-EN.png)
 
-### Professional Focus
-
 ![Professional Focus — Ilya Trishkin](IT-Professional-Focus-EN.png)
-
-### Development Directions
 
 ![Development Directions — Ilya Trishkin](IT-Development-Directions-EN.png)
 
@@ -22,15 +16,9 @@
 
 ## Русский
 
-### Обо мне
-
 ![Илья Тришкин — специалист по информационной безопасности](IT-About-Me-RU.png)
 
-### Профессиональные направления
-
 ![Профессиональные направления — Илья Тришкин](IT-Professional-Focus-RU.png)
-
-### Направления разработки
 
 ![Направления разработки — Илья Тришкин](IT-Development-Directions-RU.png)
 
