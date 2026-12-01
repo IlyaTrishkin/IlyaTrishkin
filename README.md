@@ -26,7 +26,7 @@ I value a systematic approach: security requirements should be understandable, m
 
 ### Development Directions
 
-| 01 · CYBERSECURITY | 02 · LINUX & INFRASTRUCTURE |
+| **01 · CYBERSECURITY** | **02 · LINUX & INFRASTRUCTURE** |
 |---|---|
 | Security tools, assessment, monitoring, and automation | Linux systems, infrastructure, and administration |
 | **03 · AI & EDUCATION** | **04 · SOFTWARE ENGINEERING** |
@@ -34,7 +34,7 @@ I value a systematic approach: security requirements should be understandable, m
 
 ### Engineering Principles
 
-`Security by Design` · `Systematic Approach` · `Practical Engineering` · `Automation` · `Maintainability` · `Continuous Improvement`
+![Security by Design](https://img.shields.io/badge/SECURITY_BY_DESIGN-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Systematic Approach](https://img.shields.io/badge/SYSTEMATIC_APPROACH-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Practical Engineering](https://img.shields.io/badge/PRACTICAL_ENGINEERING-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Automation](https://img.shields.io/badge/AUTOMATION-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Maintainability](https://img.shields.io/badge/MAINTAINABILITY-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Continuous Improvement](https://img.shields.io/badge/CONTINUOUS_IMPROVEMENT-24292F?style=flat-square&labelColor=B6F23A&color=24292F)
 
 ### Technologies & Tools
 
@@ -64,7 +64,7 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ### Направления разработки
 
-| 01 · КИБЕРБЕЗОПАСНОСТЬ | 02 · LINUX И ИНФРАСТРУКТУРА |
+| **01 · КИБЕРБЕЗОПАСНОСТЬ** | **02 · LINUX И ИНФРАСТРУКТУРА** |
 |---|---|
 | Инструменты ИБ, аудит, мониторинг и автоматизация | Linux-системы, инфраструктура и администрирование |
 | **03 · ИИ И ОБРАЗОВАНИЕ** | **04 · РАЗРАБОТКА ПО** |
@@ -72,7 +72,7 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ### Инженерные принципы
 
-`Безопасность на этапе проектирования` · `Системность` · `Практическая инженерия` · `Автоматизация` · `Сопровождаемость` · `Постоянное развитие`
+![Безопасность на этапе проектирования](https://img.shields.io/badge/БЕЗОПАСНОСТЬ_НА_ЭТАПЕ_ПРОЕКТИРОВАНИЯ-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Системность](https://img.shields.io/badge/СИСТЕМНОСТЬ-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Практическая инженерия](https://img.shields.io/badge/ПРАКТИЧЕСКАЯ_ИНЖЕНЕРИЯ-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Автоматизация](https://img.shields.io/badge/АВТОМАТИЗАЦИЯ-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Сопровождаемость](https://img.shields.io/badge/СОПРОВОЖДАЕМОСТЬ-24292F?style=flat-square&labelColor=B6F23A&color=24292F) ![Постоянное развитие](https://img.shields.io/badge/ПОСТОЯННОЕ_РАЗВИТИЕ-24292F?style=flat-square&labelColor=B6F23A&color=24292F)
 
 ### Технологии и инструменты
 
