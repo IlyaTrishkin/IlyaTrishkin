@@ -1,16 +1,6 @@
 ![IT. Brand System — Ilya Trishkin](profile-banner.png)
 
-# Ilya Trishkin
-
-**Information Security Expert · Auditor · Methodologist**  
-Information Security Engineer · Software Developer
-
-[![GitHub](https://img.shields.io/badge/GitHub-IlyaTrishkin-24292f?style=flat-square&logo=github&logoColor=B6F23A)](https://github.com/IlyaTrishkin)
-[![TenChat](https://img.shields.io/badge/TenChat-ilya__trishkin-24292f?style=flat-square&logoColor=B6F23A)](https://tenchat.ru/ilya_trishkin)
-[![Habr](https://img.shields.io/badge/Habr-ilya__trishkin-24292f?style=flat-square&logo=habr&logoColor=B6F23A)](https://habr.com/ru/users/ilya_trishkin/)
-[![Email](https://img.shields.io/badge/Email-ilya__trishkin%40mail.ru-24292f?style=flat-square&logo=minutemailer&logoColor=B6F23A)](mailto:ilya_trishkin@mail.ru)
-
-[English](#english) · [Русский](#русский)
+[**EN**](#english) · [**RU**](#русский)
 
 ---
 
@@ -18,9 +8,9 @@ Information Security Engineer · Software Developer
 
 ### About
 
-I am an information security professional focused on **expert assessment, security auditing, methodology, and engineering**.
+Information security professional focused on **expert assessment, security auditing, methodology, and engineering**.
 
-My work and interests bring together information security management, regulatory compliance, security assessments, technical protection measures, and software development.
+My work brings together information security management, regulatory compliance, security assessments, technical protection measures, and software development.
 
 I value a systematic approach: security requirements should be understandable, measurable, technically achievable, and supported by clear methodology.
 
@@ -36,10 +26,11 @@ I value a systematic approach: security requirements should be understandable, m
 
 ### Development Directions
 
-- **Cybersecurity** — security tools, assessment, monitoring, and automation
-- **Linux & Infrastructure** — Linux systems, infrastructure, and administration
-- **AI & Education** — intelligent tools and educational software
-- **Software Engineering** — application development and engineering practices
+| 01 · CYBERSECURITY | 02 · LINUX & INFRASTRUCTURE |
+|---|---|
+| Security tools, assessment, monitoring, and automation | Linux systems, infrastructure, and administration |
+| **03 · AI & EDUCATION** | **04 · SOFTWARE ENGINEERING** |
+| Intelligent tools and educational software | Application development and engineering practices |
 
 ### Engineering Principles
 
@@ -73,10 +64,11 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ### Направления разработки
 
-- **Кибербезопасность** — инструменты ИБ, аудит, мониторинг и автоматизация
-- **Linux и инфраструктура** — Linux-системы, инфраструктура и администрирование
-- **ИИ и образование** — интеллектуальные инструменты и образовательное ПО
-- **Разработка программного обеспечения** — приложения и инженерные практики
+| 01 · КИБЕРБЕЗОПАСНОСТЬ | 02 · LINUX И ИНФРАСТРУКТУРА |
+|---|---|
+| Инструменты ИБ, аудит, мониторинг и автоматизация | Linux-системы, инфраструктура и администрирование |
+| **03 · ИИ И ОБРАЗОВАНИЕ** | **04 · РАЗРАБОТКА ПО** |
+| Интеллектуальные инструменты и образовательное ПО | Приложения и инженерные практики |
 
 ### Инженерные принципы
 
@@ -90,7 +82,7 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ## Contacts / Контакты
 
-- **GitHub:** [@IlyaTrishkin](https://github.com/IlyaTrishkin)
-- **TenChat:** [ilya_trishkin](https://tenchat.ru/ilya_trishkin)
-- **Habr:** [ilya_trishkin](https://habr.com/ru/users/ilya_trishkin/)
-- **Email:** [ilya_trishkin@mail.ru](mailto:ilya_trishkin@mail.ru)
+[![GitHub](https://img.shields.io/badge/GitHub-IlyaTrishkin-24292f?style=flat-square&logo=github&logoColor=B6F23A)](https://github.com/IlyaTrishkin)
+[![TenChat](https://img.shields.io/badge/TenChat-ilya__trishkin-24292f?style=flat-square)](https://tenchat.ru/ilya_trishkin)
+[![Habr](https://img.shields.io/badge/Habr-ilya__trishkin-24292f?style=flat-square&logo=habr&logoColor=B6F23A)](https://habr.com/ru/users/ilya_trishkin/)
+[![Email](https://img.shields.io/badge/Email-ilya__trishkin%40mail.ru-24292f?style=flat-square&logo=minutemailer&logoColor=B6F23A)](mailto:ilya_trishkin@mail.ru)
