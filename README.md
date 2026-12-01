@@ -78,7 +78,29 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ## Contacts / Контакты
 
-[![GitHub](https://img.shields.io/badge/GitHub-IlyaTrishkin-24292f?style=flat-square&logo=github&logoColor=B6F23A)](https://github.com/IlyaTrishkin)
-[![TenChat](https://img.shields.io/badge/TenChat-ilya__trishkin-24292f?style=flat-square)](https://tenchat.ru/ilya_trishkin)
-[![Habr](https://img.shields.io/badge/Habr-ilya__trishkin-24292f?style=flat-square&logo=habr&logoColor=B6F23A)](https://habr.com/ru/users/ilya_trishkin/)
-[![Email](https://img.shields.io/badge/Email-ilya__trishkin%40mail.ru-24292f?style=flat-square&logo=minutemailer&logoColor=B6F23A)](mailto:ilya_trishkin@mail.ru)
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/IlyaTrishkin">
+        <img src="contacts/contact-github.svg" alt="GitHub — IlyaTrishkin" width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://tenchat.ru/ilya_trishkin">
+        <img src="contacts/contact-tenchat.svg" alt="TenChat — ilya_trishkin" width="100%">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://habr.com/ru/users/ilya_trishkin/">
+        <img src="contacts/contact-habr.svg" alt="Habr — ilya_trishkin" width="100%">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="mailto:ilya_trishkin@mail.ru">
+        <img src="contacts/contact-email.svg" alt="Email — ilya_trishkin@mail.ru" width="100%">
+      </a>
+    </td>
+  </tr>
+</table>
