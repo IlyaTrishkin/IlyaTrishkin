@@ -8,11 +8,7 @@
 
 ### About
 
-Information security professional focused on **expert assessment, security auditing, methodology, and engineering**.
-
-My work brings together information security management, regulatory compliance, security assessments, technical protection measures, and software development.
-
-I value a systematic approach: security requirements should be understandable, measurable, technically achievable, and supported by clear methodology.
+![About Ilya Trishkin — Information Security Professional](IT-About-Me-EN.png)
 
 ### Professional Focus
 
@@ -48,11 +44,7 @@ My technology stack evolves with my projects. I focus on technologies that help 
 
 ### Обо мне
 
-Специалист по информационной безопасности. Основные профессиональные направления — **экспертиза, аудит, методология и инженерная реализация решений**.
-
-Мои интересы объединяют управление информационной безопасностью, выполнение требований законодательства и стандартов, оценку защищённости, технические меры защиты и разработку программного обеспечения.
-
-Для меня важен системный подход: требования безопасности должны быть понятными, измеримыми, технически реализуемыми и подкреплёнными качественной методологией.
+![Илья Тришкин — специалист по информационной безопасности](IT-About-Me-RU.png)
 
 ### Профессиональные направления
 
