@@ -1,4 +1,4 @@
-![IT. Brand System — Ilya Trishkin](profile-banner.png)
+![IT. — Intelligent Tools. Inspiring Trust. | Ilya Trishkin](IT-Brand-System-GitHub-Banner-v3.png)
 
 [**EN**](#english) · [**RU**](#русский)
 
