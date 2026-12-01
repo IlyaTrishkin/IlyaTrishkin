@@ -1,4 +1,4 @@
-# Ilya Trishkin
+# Trishkin Ilya Konstantinovich
 
 **Information Security Expert · Auditor · Methodologist**  
 Information Security Engineer · Software Developer
