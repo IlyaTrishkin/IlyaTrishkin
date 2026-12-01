@@ -1,6 +1,6 @@
-![IT. — Intelligent Technologies. Imaginative Thinking. | Ilya Trishkin](profile-banner.svg)
+![IT. — Intelligent Technologies. Imaginative Thinking. | Ilya Trishkin](IT-Profile-Banner.png)
 
-[**EN**](#english) · [**RU**](#русский)
+<a href="#english"><img src="language/en.svg" alt="English" width="160"></a> <a href="#русский"><img src="language/ru.svg" alt="Русский" width="160"></a>
 
 ---
 
